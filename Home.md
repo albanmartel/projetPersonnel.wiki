@@ -2,6 +2,6 @@ Table des matières :
 
 1. [Utiliser la fonction NAS de la Freebox Delta](Freebox-Delta-as-NAS)
 
-1. [Mettre les disques en place](Mettre)
+1. [Mettre les disques en place](Mettre-les-disques-dans-le-Freebox-Delta)
 
 1. [Administrer la Freebox Delta](Administration-de-la-Freebox-Delta)
