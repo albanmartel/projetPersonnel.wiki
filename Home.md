@@ -1,4 +1,6 @@
-Table des matières : 
+# Table des matières : 
+
+## Utiliser la FreeBox Delta comme NAS
 
 1. [Utiliser la fonction NAS de la Freebox Delta](Freebox-Delta-as-NAS)
 
