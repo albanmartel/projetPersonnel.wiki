@@ -11,3 +11,9 @@
 1. [Administrer le RAID](Interface-d'administration-du-Raid)
 
 1. [Créer une grappe RAID](Cr%C3%A9er-une-grappe-RAID)
+
+## Utiliser FreeBox Delta pour installer une VM
+
+## Capturer une image Windows d'un système d'exploitation installé
+
+## Installer un serveur PXE/IPXE 
