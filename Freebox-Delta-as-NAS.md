@@ -1,10 +1,10 @@
-# Pourquoi j’ai choisi la freebox Delta ?
+# Les avantages de la freebox Delta ?
 
 ![freebox-delta](https://github.com/user-attachments/assets/dc8a82df-27b7-41f3-ac2d-76884a3567aa)
 
-En tant qu'abonné free, il y a le choix entre plusieurs types de matériel mise à disposition.
+Le fournisseur Free propose de mettre à disposition plusieurs type de matériel.
 
-J'ai choisi cette box parce qu'elle permet de disposer d'un NAS.
+En tant qu'abonné mon choix s'est fixé sur celui de la box DELTA.
 
 **Avantage:** C NAS sera allumé en permanence ou quasi.
 
