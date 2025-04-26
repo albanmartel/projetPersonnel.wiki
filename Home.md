@@ -1,1 +1,1 @@
-[Transformer une Freebox Delta en NAS](Freebox-Delta-as-NAS)
+[Freebox Delta en NAS](Freebox-Delta-as-NAS)
