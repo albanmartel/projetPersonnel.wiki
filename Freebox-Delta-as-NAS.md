@@ -17,7 +17,5 @@ En tant qu'abonné mon choix s'est fixé sur celui de la box DELTA.
 * Devoir fournir 4 disques au format **format 2,5 pouces**.
 
 
-Pour cela j'ai acheté 4 disques au **format 2,5 pouces** de 2 To chacun.
-
 **Objectif** 
 * Ce NAS me servira de Media center Vidéo pour nos vidéos depuis le réseau.
