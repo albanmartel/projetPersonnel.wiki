@@ -7,17 +7,15 @@ Le fournisseur Free propose de mettre à disposition plusieurs type de matériel
 En tant qu'abonné mon choix s'est fixé sur celui de la box DELTA.
 
 **Avantage:** 
-Utiliser un matériel indispensable pour fournir internet. 
-
-Par défaut ce matériel est quasi allumé en permanence. Le NAS précédent me servait à faire uniquement de la sauvegarde. Il n'était pas allumé en permanence. 
+* Utiliser un matériel indispensable pour fournir internet. 
+* C'est un matériel est quasi allumé en permanence. Contrairement au NAS de sauvegarde précédent faiblement utilisé et peu souvent allumé.
 
 
 **Inconvénient:**
 Matériel mise à disposition par le FAI.
 
-La box DELTA a un système de refroidissement léger par rapport à un NAS professionnel.
-
-Devoir fournir 4 disques au format **format 2,5 pouces**.
+* La box DELTA a un système de refroidissement léger par rapport à un NAS professionnel.
+* Devoir fournir 4 disques au format **format 2,5 pouces**.
 
 
 Pour cela j'ai acheté 4 disques au **format 2,5 pouces** de 2 To chacun.
