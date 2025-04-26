@@ -13,7 +13,7 @@
 
 1. Rallumer le matériel 
 
-1. Se rendre à la page d'administration de la Freebox Delta
+1. [Se rendre à la page d'administration de la Freebox Delta ](Administration-de-la-Freebox-Delta)
 
 Source : [Univers freebox mettre en place un NAS sur une freeDelta](https://www.universfreebox.com/article/47851/Tuto-comment-mettre-en-place-le-NAS-et-le-RAID-sur-le-serveur-de-la-Freebox-Delta)
 
