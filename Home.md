@@ -1,1 +1,1 @@
-[Freebox Delta en NAS](Freebox-Delta-as-NAS)
+[Utiliser la fonction NAS de la Freebox Delta](Freebox-Delta-as-NAS)
