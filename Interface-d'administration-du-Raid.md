@@ -9,4 +9,4 @@ _Capture d'écran du mode avancé_
 ![Screenshot 2025-04-14 at 15-21-31 Freebox OS](https://github.com/user-attachments/assets/1991f59f-8760-4bf5-82af-4ce0131af8e4)
 Capture d'écran du partage 
 1. Pour l’instant, c'est vide, il n’y a pas de grappe de disques raid ! 
-1. [Cliquer sur créer un array RAID](Creer-raid)
+1. [Cliquer sur créer un array RAID](Créer-une-grappe-raid)
