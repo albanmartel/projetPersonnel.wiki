@@ -1,0 +1,1 @@
+# Utiliser Tiny11Builder pour alléger Windows 11
