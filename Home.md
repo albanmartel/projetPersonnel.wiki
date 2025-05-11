@@ -14,6 +14,11 @@
 
 ## Utiliser FreeBox Delta pour installer une VM
 
+## Utiliser des scripts pour créer une ISO Windows 11 allégée
+
+1. [Constater les différences de consommation entre les systèmes d'exploitation de Windows](Augmentation_de_la_consommation_des_ressources)
+
+
 ## Capturer une image Windows d'un système d'exploitation installé
 
 ## Installer un serveur PXE/IPXE 
