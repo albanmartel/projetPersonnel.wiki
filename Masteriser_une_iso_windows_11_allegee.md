@@ -1,4 +1,4 @@
-# Créer une image ISO de Windows 11 allégée
+# Les resources nécessaires pour un système Windows et leurs évolution au cours du temps
 
 Nous faisons tous à un moment où un autre le constat suivant : la consommation de ressources des les systèmes d'exploitations informatiques a augmenté au fil du temps. 
 
