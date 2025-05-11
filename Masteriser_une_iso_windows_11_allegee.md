@@ -8,7 +8,7 @@ Si nous comparons Windows 10 et en Windows 11 sur le plan des exigences matérie
 
 ***
 
-**Processeur** :  1 gigahertz (GHz) ou plus, avec au moins 2 cœurs sur un processeur 64 bits compatible
+**Processeur** :  1 gigahertz (GHz) ou plus, avec un processeur 64 bits compatible
 
 **RAM** : 4 gigaoctets (Go)
 
@@ -16,8 +16,21 @@ Si nous comparons Windows 10 et en Windows 11 sur le plan des exigences matérie
 
 etc.
 
-_Source :_ [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)
+_Source : [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)_
 
+**Windows 10**
+
+***
+
+**Processeur** :  1 gigahertz (GHz) ou plus, avec un processeur 64 bits compatible
+
+**RAM** : 2 gigaoctets (Go)
+
+**Stockage** : > ou = à 20 Go
+
+etc.
+
+_Source :_ [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)
 
 
 
