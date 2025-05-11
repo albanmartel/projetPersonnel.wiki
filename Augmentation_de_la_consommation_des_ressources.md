@@ -45,8 +45,11 @@ Nous observons une consommation de ressources **2 fois plus importante sur windo
 
 ## Est-il possible de disposé d'un système Windows allégé ?
 
-1. L'utilisation de [Tiny11](https://github.com/ntdevlabs/tiny11builder) permet par exemple d'obtenir un Windows 11 allégée. 
-1. Le fichier d'automatisation d'insta [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall)
+Oui, en masterisation une image officielle de Windows 11.
+
+Voici des outils pour construire une image ISO allégée Windows 11
+1. Le script Power-Shell [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder) purge des logiciels optionnels de Windows 11. 
+1. Le script Power-Shell [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall) permet d'inclure un fichier de réponses automatiques (autounattend.xml) dans une ISO pour éviter de réinstaller les logiciels optionnels et automatiser l’installation de Windows 11. 
 
 _Sources des caractéristiques minimales :_ 
 
