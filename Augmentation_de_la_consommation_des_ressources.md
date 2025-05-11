@@ -1,6 +1,8 @@
 # Augmentation de la consommation des ressources des systèmes Windows au fils du temps
 
-Nous faisons tous à un moment où un autre le constat suivant : la consommation de ressources des les systèmes d'exploitations informatiques a augmenté au fil du temps. 
+Nous faisons tous à un moment où un autre le constat suivant : 
+
+la consommation de ressources des les systèmes d'exploitations informatiques a augmenté au fil du temps. 
 
 Comparons Windows 11, Windows 10, Windows XP sur le plan des exigences matérielles minimales requises :
 
@@ -33,11 +35,27 @@ Comparons Windows 11, Windows 10, Windows XP sur le plan des exigences matériel
 **Stockage** : > ou = à 2 Go
 
 ***
+Nous observons une consommation de ressources **2 fois plus importante sur windows 11 par rapport à windows 10**. 
+
+## Quel impact a le changement de système d'exploitation pour les utilisateurs ?
+
+1. Changer le matériel non supporté par le nouveau système d'exploitation windows.
+1. Recycler le matériel remplacé.
+1. Installer le système d'exploitation.  
+
+## Est-il possible de disposé d'un système Windows allégé ?
+
+1. L'utilisation de [Tiny11](https://github.com/ntdevlabs/tiny11builder) permet par exemple d'obtenir un Windows 11 allégée. 
+1. Le fichier d'automatisation d'insta [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall)
+
 _Sources des caractéristiques minimales :_ 
 
 _[Windows 11 64 bits](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)_, 
 _[Windows 10 64 bits](https://www.microsoft.com/fr-fr/windows/windows-10-specifications)_, 
 _[windows XP 64 bits](https://www.lojiciels.com/quelle-est-la-configuration-minimale-requise-pour-windows-xp/)_
 
-_Note : _
-_L'ensemble des caractéristiques ne seront pas reprises dans cette page. Entre Windows XP et Windows 11, environ 20 ans se sont écoulés._
+_Notes:_ 
+
+1. _L'ensemble des caractéristiques nécessaires aux systèmes d'exploitations windows ne seront pas reprises dans cette page._
+1. _Entre Windows XP et Windows 11, environ 20 ans se sont écoulés._
+1. _Au cours du temps des fichiers résidus s'accumulent sur le disque dur. Après quelques années, remasteriser le poste de travail permet de  retrouver des performances._ 
