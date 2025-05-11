@@ -51,14 +51,14 @@ Voici des outils pour construire une image ISO allégée Windows 11
 1. Le script Power-Shell [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder) purge des logiciels optionnels de Windows 11. 
 1. Le script Power-Shell [UnattendedWinstall](https://github.com/memstechtips/UnattendedWinstall) permet d'inclure un fichier de réponses automatiques (autounattend.xml) dans une ISO pour éviter de réinstaller les logiciels optionnels et automatiser l’installation de Windows 11. 
 
-_Sources des caractéristiques minimales :_ 
-
-_[Windows 11 64 bits](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)_, 
-_[Windows 10 64 bits](https://www.microsoft.com/fr-fr/windows/windows-10-specifications)_, 
-_[windows XP 64 bits](https://www.lojiciels.com/quelle-est-la-configuration-minimale-requise-pour-windows-xp/)_
 
 _Notes:_ 
 
 1. _L'ensemble des caractéristiques nécessaires aux systèmes d'exploitations windows ne seront pas reprises dans cette page._
 1. _Entre Windows XP et Windows 11, environ 20 ans se sont écoulés._
 1. _Au cours du temps des fichiers résidus s'accumulent sur le disque dur. Après quelques années, remasteriser le poste de travail permet de  retrouver des performances._ 
+
+_Sources des caractéristiques minimales :_ 
+_[Windows 11 64 bits](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)_, 
+_[Windows 10 64 bits](https://www.microsoft.com/fr-fr/windows/windows-10-specifications)_, 
+_[windows XP 64 bits](https://www.lojiciels.com/quelle-est-la-configuration-minimale-requise-pour-windows-xp/)_
