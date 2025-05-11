@@ -4,8 +4,9 @@ Nous faisons tous à un moment où un autre le constat suivant : la consommation
 
 Si nous comparons Windows 10 et en Windows 11 sur le plan des exigences matérielles minimales requises :
 
-
 **Windows 11**
+
+***
 
 **Processeur** :  1 gigahertz (GHz) ou plus, avec au moins 2 cœurs sur un processeur 64 bits compatible
 
@@ -16,6 +17,8 @@ Si nous comparons Windows 10 et en Windows 11 sur le plan des exigences matérie
 etc.
 
 Source : [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)
+
+
 
 
 ns . Si j'utilise ses exemples de systèmes d'exploitations aussi différents c'est à dessein. Certes les époques changent et les besoins numériques aussi. Mais pourquoi, est-il nécessaire de changer de matériel alors que peux-être une version allégée pourrait le faire et il serait possible de bénéficier d'une version à jour sur un matériel sur lequel windows 10 tournait très bien.
