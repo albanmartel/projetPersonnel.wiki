@@ -1,8 +1,8 @@
-# Les resources nécessaires pour un système Windows et leurs évolution au cours du temps
+# Augmentation de la consommation des ressources systèmes Windows au fils du temps
 
 Nous faisons tous à un moment où un autre le constat suivant : la consommation de ressources des les systèmes d'exploitations informatiques a augmenté au fil du temps. 
 
-Si nous comparons Windows 11, Windows 10, Windows XP sur le plan des exigences matérielles minimales requises :
+Comparons Windows 11, Windows 10, Windows XP sur le plan des exigences matérielles minimales requises :
 
 ***
 **Windows 11**
