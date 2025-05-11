@@ -16,7 +16,7 @@ Si nous comparons Windows 10 et en Windows 11 sur le plan des exigences matérie
 
 etc.
 
-Source : [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)
+_Source :_ [Caractéristiques matérielles minimales Windows 11](https://www.microsoft.com/fr-fr/windows/windows-11-specifications)
 
 
 
