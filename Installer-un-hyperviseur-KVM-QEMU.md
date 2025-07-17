@@ -4,7 +4,7 @@ L'objectif est de transformé mon poste Debian 12 en hyperviseur.
 
 De cette manière il sera possible de disposer d'une VM Windows 11 pour créer un master déployable par la suite.
 
-Voici les étapes suivies :
+Voici les étapes suivantes :
 1. Installation des paquets débian nécessaires
 
 1. Paramétrer la résolution du nom
