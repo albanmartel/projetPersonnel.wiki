@@ -14,17 +14,7 @@
 
 ## Utiliser FreeBox Delta pour installer une VM
 
-J'ai testé l'installation d'une VM alpine linux (un distribution légère souvent utilisé dans des containers). 
-
-Elle m'a permis de disposer d'un serveur DNS local (dnsmasq). 
-
-En revanche pour une VM Windows, Je trouve que ce n'est pas assez puissant.
-
-Même s'il est possible d'ajouter de la RAM pour avoir un équipement plus puissant, je n'ai pas fait ce choix. 
-
-Je veux éviter d'avoir à engager ma responsabilité en cas de dégradation d'un matériel mis à disposition par le FAI.
-
-Pour créer un master de Windows 11 cette solution de virtualisation n'est pas appropriée.
+1. [Utiliser Freebox Delta comme un gestionnaire de machines virtuelles](https://github.com/albanmartel/projetPersonnel/wiki/Freebox-as-virtual-machine-manager)
 
 ## Installer un hyperviseur sous Débian 12
 
