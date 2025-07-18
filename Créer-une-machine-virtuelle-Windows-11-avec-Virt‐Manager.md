@@ -14,3 +14,21 @@ _Ajouter une nouvelle connexion_ puis sur _connecter_.
 
 _Ajouter nouvelle machine virtuelle_ puis sur _Forward_.
 
+### Ajouter un média d'installation
+
+<img width="1391" height="567" alt="Localiser un média d'installation partie 1" src="https://github.com/user-attachments/assets/0a951394-2a45-4467-9fda-8102cfbfe007" />
+
+_Parcourir_ puis _Parcourir en local_
+
+<img width="1311" height="882" alt="Sélection du répertoire où se situe l'iso" src="https://github.com/user-attachments/assets/5ab24461-737f-4c24-9628-b526e4e1dc7a" />
+
+Une fois l'iso d'installation du système Windows 11 valider avec _Ouvrir_ puis _Forward_
+
+
+### Définir RAM et CPU
+
+<img width="520" height="559" alt="Définir RAM et CPU" src="https://github.com/user-attachments/assets/d15991a1-c1a2-4c65-9f33-25f98e44e5ba" />
+
+Cette popup permet de définit la quantité de RAM et le nombre de CPU alloués à la VM, Validez le choix avec _Forward_
+
+
