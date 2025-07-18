@@ -41,7 +41,7 @@ Configuration à corriger :
     plugins=ifupdown,keyfile
     dns=dnsmasq
 
-Le paramètre à corriger est dns=dnsmasq soit en écrivant dns=default ou simplement en effaçant la ligne dns
+Le paramètre à effacer est _dns=dnsmasq_
 
 ### Reconfigurer NetworkManager
 
