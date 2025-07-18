@@ -31,4 +31,28 @@ Une fois l'iso d'installation du système Windows 11 valider avec _Ouvrir_ puis 
 
 Cette popup permet de définit la quantité de RAM et le nombre de CPU alloués à la VM, Validez le choix avec _Forward_
 
+### Définir La taille du disque et son emplacement
+
+<img width="1429" height="585" alt="Définir La taille du disque et son emplacement" src="https://github.com/user-attachments/assets/f00898a4-97a0-4901-9978-a09a6f925391" />
+
+A Gauche, je définis la taille du disque de la VM dans le terminal à droite, je regarde sur quel disque je peux stocker l'image qcow2 de la VM.
+
+     df -h
+
+Finalement, j'ai assez d'espace dans le disque dédié aux données de l'utilisateur _/home_.
+
+<img width="1312" height="1010" alt="Choix de l'emplacement de l'image du disque dur de la VM" src="https://github.com/user-attachments/assets/85364e01-be3e-4fbc-81ee-c97a36b3a263" />
+
+Je définis un nouveau pool nommé _répertoire-local_ où seront créer les disques durs de mes futures machines virtuelles.
+
+<img width="575" height="441" alt="Créer un nouveau pool de VM dans le répertoire utilisateur" src="https://github.com/user-attachments/assets/bfadec6a-2967-4572-9404-70f71a270818" />
+
+Voici un exemple de création d'un nouveau pool de VM dans le répertoire utilisateur.
+
+
+
+
+
+
+
 
