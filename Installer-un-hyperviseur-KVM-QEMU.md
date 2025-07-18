@@ -1,4 +1,4 @@
-# Installer un hyperviseur KVM/QEMU
+# Installer un hyperviseur QEMU/KVM
 
 Je vais transformer mon poste de travail [Debian 12](https://www.debian.org/) en hyperviseur. 
 
@@ -77,33 +77,36 @@ Le paramètre à corriger est le suivant _dns=dnsmasq_. Je dois le modifier en _
     [ifupdown]
     managed=false
 
-### Installation des paquets Débian nécessaires
+### Installation des paquets Debian nécessaires
+
+    sudo apt install -y qemu-system libvirt-daemon-system
+    sudo apt install -y qemu-kvm libvirt-daemon bridge-utils virtinst
+    sudo adduser $USER libvirt
+    sudo adduser $USER kvm    
+    sudo apt install -y qemu-guest-agent qemu-block-extra
+    sudo apt install -y libguestfs-tools libosinfo-bin virt-manager
 
 
+### Utilisation de virt-manager
 
-1. Paramétrer la résolution du nom
+**Virt-manager (Virtual Machine Manager)** est une application qui permet la gestion des machines virtuelle via libvirt. Avec son interface graphique simple, La création, la surveillance et la modification de machines virtuelles sont facilitées, via son interface graphique.
 
-1. Démarrer l'application virt-manager
+### Tutoriel Virt-Manager 
+[Virt-manager : Un gestionnaire graphique de machine virtuelle](https://debian-facile.org/doc:autres:vm:virt-manager)
 
-1. Création d'une VM avec un accès en pont réseau pour accéder au dossier de stockage réseau
+La librairie libvirsh permet d'administrer en ligne de commande les machines virtuelle : 
 
-1. Installation de Windows 11
-
-1. Configurer un lecteur réseau pour accéder au dossier réseau de partage
-
-1. Installer Windows ADK (Assessment Deployment Kit) et le module ADK en local 
-
-1. Créer un support de dépannage WinPE
-
-1. Généraliser le système sysprep
-
-1. Capturer une image système
-
-1. Personnaliser le fichier de réponse
-
-1. Exporter l'image sur le dossier de partage
-
-1. Déployer l'image 
+    # Lister les VM 
+    sudo virsh list --all
+    
+    # Démarrer une machine virtuelle
+    sudo virsh start vm_name
+    
+    # Arrêt d’une machine virtuelle
+    sudo virsh shutdown vm_name
+    
+    # Obtenir des informations sur la machine virtuelle
+    sudo virsh dominfo vm_name
 
 
 
