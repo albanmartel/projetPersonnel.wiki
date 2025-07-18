@@ -14,6 +14,22 @@
 
 ## Utiliser FreeBox Delta pour installer une VM
 
+J'ai testé l'installation d'une VM alpine linux (un distribution légère souvent utilisé dans des containers). 
+
+Elle m'a permis de disposer d'un serveur DNS local (dnsmasq). 
+
+En revanche pour une VM Windows, Je trouve que ce n'est pas assez puissant.
+
+Même s'il est possible d'ajouter de la RAM pour avoir un équipement plus puissant, je n'ai pas fait ce choix. 
+
+Je veux éviter d'avoir à engager ma responsabilité en cas de dégradation d'un matériel mis à disposition par le FAI.
+
+Pour créer un master de Windows 11 cette solution de virtualisation n'est pas appropriée.
+
+## Installer un hyperviseur sous Débian 12
+
+
+
 ## Utiliser des scripts pour créer une ISO Windows 11 allégée
 
 1. [Constater les différences de consommation entre les systèmes d'exploitation de Windows](Augmentation_de_la_consommation_des_ressources)
