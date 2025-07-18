@@ -17,9 +17,7 @@ Sur l'hôte Debian sont présents  :
 * **[dnsmasq](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)**, un serveur local de dns, de dhcp. Je l'ai utilisé pour tester l'augmentation de la vitesse de navigation en diminuant le trafic DNS à l'aide d'un cache DNS local. Je n'en ai plus besoin. 
 
 ### Désinstallation de dnsmasq
-
-Première étape, je désinstalle dnsmasq.
-    
+ 
     # Arrêt du service dnsmasq du systemd 
     sudo systemctl stop dnsmasq
     
@@ -29,12 +27,23 @@ Première étape, je désinstalle dnsmasq.
     # Effacer le paquet debian de dnsmasq
     sudo apt autoremove dnsmasq -y
 
-Effacement des fichiers de configuration de dnsmasq
+### Effacer la configuration de dnsmasq
 
     sudo rm -rf /etc/dnsmasq.conf
     sudo rm -rf /etc/dnsmasq.conf.bak
 
-Il maintenant nécessaire de reconfigurer NetworkManager.
+Pour que dnsmasq puisse fonctionner avec NetworkManager, j'ai du modifier le paramètre dns du fichier de configuration NetworkManager.conf.
+J'ai utilisé le manuel officiel de [NetworkManager.conf](https://manpages.debian.org/bullseye/network-manager/NetworkManager.conf.5.en.html)
+
+Configuration à corriger : 
+
+    [main]
+    plugins=ifupdown,keyfile
+    dns=dnsmasq
+
+Le paramètre à corriger est dns=dnsmasq soit en écrivant dns=default ou simplement en effaçant la ligne dns
+
+### Reconfigurer NetworkManager
 
     # Dans un terminal je me position dans le dossier de paramètres de NetworkManager
     cd /etc/NetworkManager
@@ -49,6 +58,14 @@ Il maintenant nécessaire de reconfigurer NetworkManager.
     sudo vim /etc/NetworkManager/NetworkManager.conf
     ### pour ceux qui préfèrent nano cela serait
     sudo nano /etc/NetworkManager/NetworkManager.conf
+
+### Revenir à la configuration d'origine de NetworkManager.conf
+
+    [main]
+    plugins=ifupdown,keyfile
+     
+    [ifupdown]
+    managed=false
 
 
 ### Installation des paquets Débian nécessaires
