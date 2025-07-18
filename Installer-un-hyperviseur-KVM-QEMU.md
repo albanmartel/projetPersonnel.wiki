@@ -14,9 +14,41 @@ KVM est l'hyperviseur utilisé par la distribution [Proxmox](https://www.proxmox
 Sur l'hôte Debian sont présents  : 
 * **NetworkManager**, un logiciel graphique de configuration du réseau
 
-* **Dnsmasq**, un serveur local pouvant servir de serveur dns, de serveur dhcp
+* **[dnsmasq](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)**, un serveur local de dns, de dhcp. Je l'ai utilisé pour tester l'augmentation de la vitesse de navigation en diminuant le trafic DNS à l'aide d'un cache DNS local. Je n'en ai plus besoin. 
+
+### Désinstallation de dnsmasq
 
 Première étape, je désinstalle dnsmasq.
+    
+    # Arrêt du service dnsmasq du systemd 
+    sudo systemctl stop dnsmasq
+    
+    # Désactivation du service dnsmasq du systemd 
+    sudo systemctl disable dnsmasq
+
+    # Effacer le paquet debian de dnsmasq
+    sudo apt autoremove dnsmasq -y
+
+Effacement des fichiers de configuration de dnsmasq
+
+    sudo rm -rf /etc/dnsmasq.conf
+    sudo rm -rf /etc/dnsmasq.conf.bak
+
+Il maintenant nécessaire de reconfigurer NetworkManager.
+
+    # Dans un terminal je me position dans le dossier de paramètres de NetworkManager
+    cd /etc/NetworkManager
+    
+    # Vérification de son contenu 
+    ls -al
+
+    # Copie de sauvegarde
+    sudo cp NetworkManager.conf NetworkManager.conf.dnsmasq
+
+    # Edition de /etc/NetworkManager/NetworkManager.conf
+    sudo vim /etc/NetworkManager/NetworkManager.conf
+    ### pour ceux qui préfèrent nano cela serait
+    sudo nano /etc/NetworkManager/NetworkManager.conf
 
 
 ### Installation des paquets Débian nécessaires
