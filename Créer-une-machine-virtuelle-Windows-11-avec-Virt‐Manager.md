@@ -47,12 +47,21 @@ Je définis un nouveau pool nommé _répertoire-local_ où seront créer les dis
 
 <img width="575" height="441" alt="Créer un nouveau pool de VM dans le répertoire utilisateur" src="https://github.com/user-attachments/assets/bfadec6a-2967-4572-9404-70f71a270818" />
 
-Voici un exemple de création d'un nouveau pool de VM dans le répertoire utilisateur.
+<img width="1377" height="552" alt="Créer un nouveau pool de VM dans le répertoire utilisateur et un nouveau volume" src="https://github.com/user-attachments/assets/9b71fecf-3450-411a-9806-f0e77b961c3a" />
 
+Voici un exemple de création d'un nouveau pool de VM (_répertoire-local_) puis création  d'un nouveau volume.
 
+<img width="586" height="576" alt="Popup de création d'un nouveau volume" src="https://github.com/user-attachments/assets/5de9d5d3-f17d-4d28-87b5-205f627d9791" />
 
+Choisir le nom de la VM et sa capacité.
 
+<img width="953" height="543" alt="Finaliser la création de la VM et donner permission d'écriture et de lecture du nouveau pool" src="https://github.com/user-attachments/assets/93799e2c-f179-49d5-be32-e8653536c6e6" />
 
+Finaliser la création de la VM et donner permission d'écriture et de lecture du nouveau pool
+
+<img width="1926" height="1079" alt="Installation de Windows 11" src="https://github.com/user-attachments/assets/9f1593cc-8876-46d2-866d-3bfa9a4d6391" />
+
+Début d'installation de Windows 11
 
 
 
