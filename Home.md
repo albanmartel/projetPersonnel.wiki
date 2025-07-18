@@ -28,7 +28,7 @@ Pour créer un master de Windows 11 cette solution de virtualisation n'est pas a
 
 ## Installer un hyperviseur sous Débian 12
 
-
+1. [Installer un hyperviseur QEMU KVM](https://github.com/albanmartel/projetPersonnel/wiki/Installer-un-hyperviseur-QEMU-KVM)
 
 ## Utiliser des scripts pour créer une ISO Windows 11 allégée
 
