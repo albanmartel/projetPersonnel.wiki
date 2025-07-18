@@ -1,11 +1,27 @@
 # Installer un hyperviseur KVM/QEMU
 
-L'objectif est de transformé mon poste Debian 12 en hyperviseur.
+Je vais transformer mon poste de travail [Debian 12](https://www.debian.org/) en hyperviseur. 
 
-De cette manière il sera possible de disposer d'une VM Windows 11 pour créer un master déployable par la suite.
+Cela me permettra de disposer d'une machine virtuelle [Windows 11](https://adoption.microsoft.com/fr-fr/windows-11/) dédiée.
 
-Voici les étapes suivantes :
-1. Installation des paquets débian nécessaires
+Mon objectif est de créer un master à partir d'une capture d'une image système. 
+
+## Transformer Debian 12 en hyperviseur
+
+L'hyperviseur utilisé est [Qemu](https://fr.wikipedia.org/wiki/QEMU)/[KVM](https://www.ovhcloud.com/fr/learn/what-is-kvm/). 
+KVM est l'hyperviseur utilisé par la distribution [Proxmox](https://www.proxmox.com/en/).
+
+Sur l'hôte Debian sont présents  : 
+* **NetworkManager**, un logiciel graphique de configuration du réseau
+
+* **Dnsmasq**, un serveur local pouvant servir de serveur dns, de serveur dhcp
+
+Première étape, je désinstalle dnsmasq.
+
+
+### Installation des paquets Débian nécessaires
+
+
 
 1. Paramétrer la résolution du nom
 
