@@ -20,6 +20,10 @@
 
 1. [Installer un hyperviseur QEMU KVM](https://github.com/albanmartel/projetPersonnel/wiki/Installer-un-hyperviseur-QEMU-KVM)
 
+## Créer une machine virtuelle Windows 11 avec Virt-Manager
+
+1. [Créer une machine virtuelle Windows 11 avec Virt-Manager](https://github.com/albanmartel/projetPersonnel/wiki/Cr%C3%A9er-une-machine-virtuelle-Windows-11-avec-Virt%E2%80%90Manager)
+
 ## Utiliser des scripts pour créer une ISO Windows 11 allégée
 
 1. [Constater les différences de consommation entre les systèmes d'exploitation de Windows](Augmentation_de_la_consommation_des_ressources)
