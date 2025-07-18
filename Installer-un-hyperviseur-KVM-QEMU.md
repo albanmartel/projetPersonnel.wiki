@@ -32,16 +32,25 @@ Sur l'hôte Debian sont présents  :
     sudo rm -rf /etc/dnsmasq.conf
     sudo rm -rf /etc/dnsmasq.conf.bak
 
-Pour que dnsmasq puisse fonctionner avec NetworkManager, j'ai du modifier le paramètre dns du fichier de configuration NetworkManager.conf.
+Quand j'ai utilisé dnsmasq comme proxy DNS. J'ai dû modifier le paramétrage de NetworkManager de façon qu'il puisse fonctionner avec dnsmasq.
+
+A cette étape je modifie les paramètres de NetworkManager.conf. 
+
+L'objectif est revenir à une résolution DNS traditionnelle dans Linux.
+la résolution DNS doit à nouveau pouvoir se faire en passant par le traditionnel fichier _/etc/resolv.conf_.
+ afin , j'ai du modifier le paramètre dns du fichier de configuration NetworkManager.conf.
 J'ai utilisé le manuel officiel de [NetworkManager.conf](https://manpages.debian.org/bullseye/network-manager/NetworkManager.conf.5.en.html)
 
-Configuration à corriger : 
+En l'état actuel, /etc/NetworkManager/NetworkManager.conf est comme ci-dessous :  
 
     [main]
     plugins=ifupdown,keyfile
     dns=dnsmasq
 
-Le paramètre à effacer est _dns=dnsmasq_
+    [ifupdown]
+    managed=false
+
+Le paramètre à corriger est le suivant _dns=dnsmasq_. Je dois le modifier en _dns=none_, de façon à ce que la résolution DNS se fasse indépendamment de NetworkManager
 
 ### Reconfigurer NetworkManager
 
@@ -59,14 +68,14 @@ Le paramètre à effacer est _dns=dnsmasq_
     ### pour ceux qui préfèrent nano cela serait
     sudo nano /etc/NetworkManager/NetworkManager.conf
 
-### Revenir à la configuration d'origine de NetworkManager.conf
+### A la fin NetworkManager.conf ressemble à ceci : 
 
     [main]
     plugins=ifupdown,keyfile
+    dns=none
      
     [ifupdown]
     managed=false
-
 
 ### Installation des paquets Débian nécessaires
 
