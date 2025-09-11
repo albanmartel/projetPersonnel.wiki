@@ -57,11 +57,11 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
 
        dism /online /cleanup-image /startcomponentcleanup /resetbase
 
-8. Vide le cache de résolution DNS."
+8. Vide le cache de résolution DNS.
 
        ipconfig /flushdns
 
-9. Réenregistre les informations DNS de l'ordinateur."
+9. Réenregistre les informations DNS de l'ordinateur.
 
        ipconfig /registerdns
 
