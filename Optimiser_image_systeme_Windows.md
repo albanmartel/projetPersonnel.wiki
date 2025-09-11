@@ -49,7 +49,7 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
 
        dism /online /cleanup-image /restorehealth
 
-06 Nettoie les anciennes versions de composants et libère de l'espace disque.
+6. Nettoie les anciennes versions de composants et libère de l'espace disque.
 
        dism /online /cleanup-image /startcomponentcleanup
         
@@ -65,7 +65,7 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
 
        ipconfig /registerdns
 
-10. Désactive l'environnement de récupération de Windows (WinRE) et place le fichier winre.wim à un emplacement standard pour la généralisation."
+10. Désactive l'environnement de récupération de Windows (WinRE) et place le fichier winre.wim à un emplacement standard pour la généralisation.
     
        reagentc /disable
 
