@@ -2,8 +2,7 @@
 
 ### 1. Le contexte
 
-Dans un premier temps, j'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11.
-Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La généralisation du système fonctionne à l'aide d'un fichier unattend.xml obtenu à partir du site [unattend-generator](https://schneegans.de/windows/unattend-generator/) fonctionne bien et permet de ne plus les réinstaller sans que cela soit voulu (Un fichier d'exemple [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) est fourni sur dans le projet).
+Dans un premier temps, je me suis inspiré du script tiny11builder [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder). J'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11 sur une machine virtuelle. (Tiny builder le fait sur une image pas sur un système en production). Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La solution trouvée c'est d'utiliser un fichier unattend.xml, il permet de créer des clefs registres pour empêcher de réinstaller sauf si cela est voulu.
 
 ### 2. A quel moment sommes-nous ?
 
