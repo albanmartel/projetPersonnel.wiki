@@ -8,7 +8,7 @@ Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparais
 
 ## Les 12 étapes pour optimiser et préparer la généralisation d'un système windows. 
 
-[Script pour guider et exécuter ses étapes d'optimisation ](https://github.com/albanmartel/projetPersonnel/blob/main/Start-ImageCleanupGuide.ps1)
+[Script powershell pour guider et exécuter ses étapes d'optimisation ](https://github.com/albanmartel/projetPersonnel/blob/main/Start-ImageCleanupGuide.ps1)
 
 01 Vérifier et corriger les erreurs du système de fichiers _C: est considéré comme le disque système (la situation la plus courante_) 
 
