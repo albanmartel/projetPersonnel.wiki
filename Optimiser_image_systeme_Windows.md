@@ -2,9 +2,20 @@
 
 Pour créer une capture d'image de windows 11, j'ai cherché à optimiser le système.
 
-1. Dans un premier temps, j'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11.
+### Le contexte
+
+Dans un premier temps, j'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11.
 Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La généralisation du système fonctionne à l'aide d'un fichier unattend.xml obtenu à partir du site [unattend-generator](https://schneegans.de/windows/unattend-generator/) fonctionne bien et permet de ne plus les réinstaller sans que cela soit voulu (Un fichier d'exemple [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) est fourni sur dans le projet).
-2. Pour optimiser la future image j'ai utilisé DISM (Deployment Imaging and Servicing Management). Au début cela n'a pas fonctionné parce que les mises à jour n'étaient pas terminées. 
+
+### A quel moment sommes-nous ?
+
+Nous sommes à la fin de l'optimisation du système windows 11 que l'on prépare pour la capture.
+
+Les boatware sont effacés
+
+Le fichier de généralisation [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) est créé comme indiqué au dessus. _J'ai créé des utilisateurs par défaut avec un mot de passe générique "Azerty1234?". Je suis conscient que je ce n'est pas à faire en production. Modifier les mots de passes en post installation, c'est rapide mais cela introduit le risque que par oubli ce ne soit pas fait._
+
+3. Pour optimiser la future image j'ai utilisé DISM (Deployment Imaging and Servicing Management). Au début cela n'a pas fonctionné parce que les mises à jour n'étaient pas terminées. 
 
 ## Les 12 étapes pour optimiser et préparer la généralisation d'un système windows. 
 
