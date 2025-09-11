@@ -2,7 +2,7 @@
 
 ### 1. Le contexte
 
-Dans un premier temps, je me suis inspiré du script tiny11builder [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder). J'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11 sur une machine virtuelle. (Tiny builder le fait sur une image pas sur un système en production). Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La solution trouvée c'est d'utiliser un fichier unattend.xml, il permet de créer des clefs registres pour empêcher de réinstaller sauf si cela est voulu.
+Dans un premier temps, je me suis inspiré du script [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder). J'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11 sur une machine virtuelle. (Tiny builder le fait sur une image pas sur un système en production). Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La solution trouvée c'est d'utiliser un fichier unattend.xml, il permet de créer des clefs registres pour empêcher de réinstaller sauf si cela est voulu.
 
 ### 2. A quel moment sommes-nous ?
 
