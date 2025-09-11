@@ -1,0 +1,59 @@
+# Les étapes pour optimiser une image système avant sa généralisation
+
+Pour créer une capture d'image de windows 11, j'ai cherché à optimiser le système.
+
+1. Dans un premier temps, j'ai cherché à comprendre et appliquer l'enlèvement des bloatware de windows 11.
+Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La généralisation du système fonctionne à l'aide d'un fichier unattend.xml obtenu à partir du site [unattend-generator](https://schneegans.de/windows/unattend-generator/) fonctionne bien et permet de ne plus les réinstaller sans que cela soit voulu.
+2. Pour optimiser la future image j'ai utilisé DISM (Deployment Imaging and Servicing Management). Au début cela n'a pas fonctionné parce que les mises à jour n'étaient pas terminées. 
+
+## Les 12 étapes pour optimiser et préparer la généralisation. 
+
+01. Vérifier et corriger les erreurs du système de fichiers _C: est considéré comme le disque système (la situtation la plus courante_) 
+
+`chkdsk C: /f`
+
+02. Vérifier l'intégrité des fichiers système et les réparer si nécessaire."
+
+`sfc /scannow`
+
+03. Analyse l'état de l'image Windows pour détecter d'éventuels problèmes.
+
+`dism /online /cleanup-image /scanhealth`
+
+04. Vérifie si des erreurs ont été signalées sur l'image Windows.
+
+`dism /online /cleanup-image /checkhealth`
+
+05. Répare l'image Windows en la restaurant à partir de sources saines.
+
+`dism /online /cleanup-image /restorehealth`
+
+06. Nettoie les anciennes versions de composants et libère de l'espace disque.
+
+`dism /online /cleanup-image /startcomponentcleanup`
+        
+07. Supprime toutes les versions de composants obsolètes pour réduire la taille de l'image. _Cette opération rend la désinstallation des mises à jour impossible._
+
+`dism /online /cleanup-image /startcomponentcleanup /resetbase`
+
+08 Vide le cache de résolution DNS."
+
+`ipconfig /flushdns`
+
+09 Réenregistre les informations DNS de l'ordinateur."
+
+`ipconfig /registerdns`
+
+10 Désactive l'environnement de récupération de Windows (WinRE) et place le fichier winre.wim à un emplacement standard pour la généralisation."
+    
+`reagentc /disable`
+
+
+11 Généralise le système pour supprimer les informations uniques, prépare l'OOBE, puis éteint le PC pour la capture. Exécuter cette commande 
+
+`C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown`
+
+12 Même commande que la précédente, mais utilise un fichier de réponses unattend.xml pour des configurations supplémentaires (par exemple, pour la fonction CopyProfile).
+
+`C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown /unattend:C:\auto_unattend.xml`
+
