@@ -66,15 +66,15 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
        ipconfig /registerdns
 
 10. Désactive l'environnement de récupération de Windows (WinRE) et place le fichier winre.wim à un emplacement standard pour la généralisation.
-    
-       reagentc /disable
+
+        reagentc /disable
 
 
 11. Généralise le système pour supprimer les informations uniques, prépare l'OOBE, puis éteint le PC pour la capture. Exécuter cette commande 
 
-       C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown
+        C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown
 
 12. Même commande que la précédente, mais utilise un fichier de réponses [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) pour des configurations supplémentaires (par exemple, pour la fonction CopyProfile).
 
-       C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown /unattend:C:\auto_unattend.xml
+        C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown /unattend:C:\auto_unattend.xml
 
