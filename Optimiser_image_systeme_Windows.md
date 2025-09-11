@@ -55,7 +55,7 @@ Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparais
 
 `C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown`
 
-12 Même commande que la précédente, mais utilise un fichier de réponses unattend.xml pour des configurations supplémentaires (par exemple, pour la fonction CopyProfile).
+12 Même commande que la précédente, mais utilise un fichier de réponses [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) pour des configurations supplémentaires (par exemple, pour la fonction CopyProfile).
 
 `C:\Windows\System32\Sysprep\sysprep.exe /generalize /oobe /shutdown /unattend:C:\auto_unattend.xml`
 
