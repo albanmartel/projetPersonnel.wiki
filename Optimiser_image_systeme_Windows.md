@@ -2,29 +2,29 @@
 
 ### 1. Le contexte
 
-Dans un premier temps, je me suis inspiré du script [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder). J'ai cherché à comprendre et appliquer l'enlèvement des bloatwares de windows 11 sur une machine virtuelle. (Tiny builder le fait sur une image pas sur un système en production). Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La solution que j'ai trouvée c'est de généraliser avec un fichier unattend.xml. Des clefs registres incluse dans le fichier xml permettent d'empêcher de réinstaller les bloatwares sauf si cela est voulu par l'administrateur.
+Dans un premier temps, je me suis inspiré du script [Tiny11Builder](https://github.com/ntdevlabs/tiny11builder). J'ai cherché à comprendre et appliquer l'enlèvement des bloatwares de windows 11 sur une machine virtuelle. (Tiny builder le fait sur une image pas sur un système en production). Cela fonctionne par contre au bout d'un certain temps, ces logiciels réapparaissent. La solution que j'ai trouvée c'est de généraliser avec un fichier unattend.xml. Des clefs registres incluses dans le fichier XML permettent d'empêcher la réinstallation des bloatwares.
 
 ### 2. A quel moment sommes-nous ?
 
-Nous sommes à la fin de l'optimisation du système windows 11 que l'on prépare pour la capture.
+Nous sommes à la fin de l'optimisation du système Windows 11 que l'on prépare pour la capture.
 
-Les boatware sont effacés
+Les boatwares sont effacés
 
-Le fichier de généralisation [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) est créé comme indiqué au dessus. _J'ai créé des utilisateurs par défaut avec un mot de passe générique "Azerty1234?". Je suis conscient que je ce n'est pas à faire en production. Modifier les mots de passes en post installation, c'est rapide mais cela introduit le risque que par oubli ce ne soit pas fait._
+Le fichier de généralisation [auto_unattend.xml](https://github.com/albanmartel/projetPersonnel/blob/main/auto_unattend.xml) est créé comme indiqué ci-dessus. _J'ai créé des utilisateurs par défaut avec un mot de passe générique "Azerty1234?". Je suis conscient que ce n'est pas à faire en production. Oublier de changer les mots de passe en post-installation, c'est un risque supplémentaire de sécurité._
 
 ### 3. Les prérequis 
 
- - Les mises à jour doivent être terminées. C'est un point bloquant et vérifié: impossible de le surmonté tant que ce n'était pas fait. 
+ - Les mises à jour doivent être terminées. C'est un point bloquant et vérifié: impossible de le surmonter tant que ce n'était pas fait. 
 
  - Être connecté à internet (contrainte liée à l'utilisation de DISM)
 
  - Être Administrateur
 
- - Avoir le droit d'exécuter des scripts powershell
+ - Avoir le droit d'exécuter des scripts PowerShell
 
-### 4. Guide powershell pour afficher et éventuellement exécuter l'optimisation
+### 4. Guide PowerShell pour afficher et éventuellement exécuter l'optimisation
 
-Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/albanmartel/projetPersonnel/blob/main/Start-ImageCleanupGuide.ps1) vous guidera à exécuter l'optimisation. (Le choix est laissé à l'utilisateur d'exécuter ou pas l'optimisation).
+Le Script PowerShell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/albanmartel/projetPersonnel/blob/main/Start-ImageCleanupGuide.ps1) vous guidera à exécuter l'optimisation. (Le choix est laissé à l'utilisateur d'exécuter ou pas l'optimisation).
 
 ### 5. Détails des étapes 
 
@@ -32,7 +32,7 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
 
        chkdsk C: /f
 
-2. Vérifier l'intégrité des fichiers système et les réparer si nécessaire."
+2. Vérifier l'intégrité des fichiers système et les réparer si nécessaire.
 
        sfc /scannow
 
@@ -79,4 +79,6 @@ Le Script powershell fourni [ Start-ImageCleanupGuide.ps1 ](https://github.com/a
 
 ## Conclusion
 
-Ce processus a été déterminant dans la création du master. Au passage tiny11builder et la généralisation m'ont permis d'avoir un système windows 11 optimisé sur un ordinateur portable ancien où le windows 11 familial tournait au début mais subissait une forte baisse de performance au bout d'une semaine au point qu'il fallait réinstaller. 
+Ce processus a été déterminant dans la création du master. Au passage tiny11builder et la généralisation m'ont permis d'avoir un système Windows 11 optimisé sur un ordinateur portable ancien. Au passage le Windows 11 familial standard tournait mais subissait une forte baisse de performance au bout d'une semaine au point qu'il fallait réinstaller. 
+
+Windows 11 est un bon produit, il est encore meilleur quand il a été optimisé et masterisé.
